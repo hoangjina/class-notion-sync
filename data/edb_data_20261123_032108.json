@@ -1,0 +1,288 @@
+{
+  "초급": [],
+  "낮초": [],
+  "낮중": [],
+  "낮중2": [
+    {
+      "id": "44bb81aa-cf01-4314-a4ba-5ecb7fcae04a",
+      "dataCollectionId": "Live939au0g9z2bq2w955b",
+      "data": {
+        "url": "https://youtube.com/live/4klpFOtre08?feature=share",
+        "image": "wix:image://v1/cc154f_6be36b0122404d6e875cfe80140a9df8~mv2.jpg/ChatGPT%20Image%202025%EB%85%84%204%EC%9B%94%2011%EC%9D%BC%20%EC%98%A4%ED%9B%84%2009_29_15_edited.jpg#originWidth=1000&originHeight=1024",
+        "_id": "44bb81aa-cf01-4314-a4ba-5ecb7fcae04a",
+        "_owner": "cc154f4f-b726-4c9b-9c83-546313419d99",
+        "_createdDate": {
+          "$date": "2025-04-22T16:15:11.112Z"
+        },
+        "text": "1",
+        "_updatedDate": {
+          "$date": "2026-11-23T01:36:00.106Z"
+        },
+        "url2": "https://www.youtube.com/shorts/smRm0lazYbA",
+        "_manualSort_85c4240e-5d23-4423-a081-909a7c7f8d7c": "2g",
+        "title": "오늘 Live 생방송",
+        "newField": "wix:document://v1/ugd/791f71_b353337dc0d24a2fbeb02b2c73f19c22.pdf/%EC%8B%A4%EC%A0%84%ED%99%9C%EC%9A%A9%20%ED%86%B5%EB%B3%80%EC%97%AD%20%ED%9B%88%EB%A0%A8%20Red%205.pdf"
+      }
+    },
+    {
+      "id": "d1f3f36b-a053-42c7-9329-07582bf7a5e6",
+      "dataCollectionId": "Live939au0g9z2bq2w955b",
+      "data": {
+        "url": "https://youtube.com/live/4klpFOtre08?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "d1f3f36b-a053-42c7-9329-07582bf7a5e6",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_createdDate": {
+          "$date": "2026-10-02T02:09:30.728Z"
+        },
+        "text": "2",
+        "_updatedDate": {
+          "$date": "2026-11-23T01:36:00.415Z"
+        },
+        "url2": "https://www.youtube.com/shorts/smRm0lazYbA",
+        "_manualSort_85c4240e-5d23-4423-a081-909a7c7f8d7c": "2g3k",
+        "title": "11월23일.월.재방송",
+        "newField": "wix:document://v1/ugd/791f71_b353337dc0d24a2fbeb02b2c73f19c22.pdf/%EC%8B%A4%EC%A0%84%ED%99%9C%EC%9A%A9%20%ED%86%B5%EB%B3%80%EC%97%AD%20%ED%9B%88%EB%A0%A8%20Red%205.pdf"
+      }
+    },
+    {
+      "id": "865a791a-ff61-4fae-b89d-bbb6ee750705",
+      "dataCollectionId": "Live939au0g9z2bq2w955b",
+      "data": {
+        "url": "https://youtube.com/live/YcIElP48KGA?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "865a791a-ff61-4fae-b89d-bbb6ee750705",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_createdDate": {
+          "$date": "2026-11-05T01:56:54.377Z"
+        },
+        "text": "3",
+        "_updatedDate": {
+          "$date": "2026-11-23T01:14:54.474Z"
+        },
+        "url2": "https://www.youtube.com/shorts/ri-hKr_SAH0",
+        "url1": "https://youtube.com/live/w9z9Lc67fiI?feature=share",
+        "_manualSort_85c4240e-5d23-4423-a081-909a7c7f8d7c": "2g3l",
+        "title": "11월19일.목.재방송"
+      }
+    },
+    {
+      "id": "6f4a498d-4c19-4bb1-bde0-f477ce431859",
+      "dataCollectionId": "Live939au0g9z2bq2w955b",
+      "data": {
+        "url": "https://youtube.com/live/oQyxtlJQDaE?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "6f4a498d-4c19-4bb1-bde0-f477ce431859",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_createdDate": {
+          "$date": "2026-11-04T01:57:35.859Z"
+        },
+        "text": "4",
+        "_updatedDate": {
+          "$date": "2026-11-23T01:14:54.924Z"
+        },
+        "url2": "https://www.youtube.com/shorts/6IVeKXeOjrI",
+        "url1": "https://youtube.com/live/w9z9Lc67fiI?feature=share",
+        "_manualSort_85c4240e-5d23-4423-a081-909a7c7f8d7c": "2g3m",
+        "title": "11월18일.수.재방송"
+      }
+    },
+    {
+      "id": "e8716fd5-edba-4d83-aacd-9a9a1ecd1459",
+      "dataCollectionId": "Live939au0g9z2bq2w955b",
+      "data": {
+        "url": "https://youtube.com/live/Q4Tzapl7nE4?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "e8716fd5-edba-4d83-aacd-9a9a1ecd1459",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_createdDate": {
+          "$date": "2026-10-06T01:08:41.614Z"
+        },
+        "text": "5",
+        "_updatedDate": {
+          "$date": "2026-11-23T01:18:07.384Z"
+        },
+        "url2": "https://www.youtube.com/shorts/FB3XcSnrmd0",
+        "url1": "https://youtube.com/live/kJIrjPp20M4?feature=share",
+        "_manualSort_85c4240e-5d23-4423-a081-909a7c7f8d7c": "2g3n",
+        "title": "11월17일.화.재방송",
+        "newField": "wix:document://v1/ugd/20fbd4_6cb26f61d37346e9b3652f4943207179.pdf/Red%205-5%20%EC%B6%94%EA%B0%80%20%EC%9E%90%EB%A3%8C%20%EB%8B%B5%EC%A7%80.pdf"
+      }
+    },
+    {
+      "id": "d07563ea-d989-4d6f-80dc-f0788f9bd732",
+      "dataCollectionId": "Live939au0g9z2bq2w955b",
+      "data": {
+        "url": "https://youtube.com/live/0PXw0wfEyTY?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "d07563ea-d989-4d6f-80dc-f0788f9bd732",
+        "_owner": "cc154f4f-b726-4c9b-9c83-546313419d99",
+        "_createdDate": {
+          "$date": "2025-04-22T16:15:32.613Z"
+        },
+        "text": "6",
+        "_updatedDate": {
+          "$date": "2026-11-05T01:59:22.318Z"
+        },
+        "url2": "https://www.youtube.com/shorts/7VpWUfJFA2A",
+        "url1": "https://youtube.com/live/qEC9D5FcM-c?feature=share",
+        "_manualSort_85c4240e-5d23-4423-a081-909a7c7f8d7c": "g",
+        "title": "11월2일.월.개강 Orientation "
+      }
+    }
+  ],
+  "직장중급반": [
+    {
+      "id": "b49950b5-dc2e-49cb-92cb-6197eeb67330",
+      "dataCollectionId": "Live939au0gi89as22c955b",
+      "data": {
+        "url": "https://youtube.com/live/XjcJzL9_nQU?feature=share",
+        "image": "wix:image://v1/cc154f_6be36b0122404d6e875cfe80140a9df8~mv2.jpg/ChatGPT%20Image%202025%EB%85%84%204%EC%9B%94%2011%EC%9D%BC%20%EC%98%A4%ED%9B%84%2009_29_15_edited.jpg#originWidth=1000&originHeight=1024",
+        "_id": "b49950b5-dc2e-49cb-92cb-6197eeb67330",
+        "_owner": "cc154f4f-b726-4c9b-9c83-546313419d99",
+        "_manualSort_60237302-57d5-40ae-9f8c-675ff11382c6": "4",
+        "_createdDate": {
+          "$date": "2025-04-22T16:22:20.818Z"
+        },
+        "_updatedDate": {
+          "$date": "2026-11-18T08:38:46.174Z"
+        },
+        "url2": "https://www.youtube.com/shorts/PLGyfFDTgTU",
+        "title": "오늘 Live 생방송",
+        "newField1": "1",
+        "newField": "wix:document://v1/ugd/791f71_0810a21f86414939a5dc9ef944ec94b1.pdf/%EC%A3%BC%ED%99%A9%2011,12%20%EC%B6%94%EA%B0%80%EC%9E%90%EB%A3%8C_%EB%8B%B5%EC%A7%80.pdf"
+      }
+    },
+    {
+      "id": "1b60464c-aa17-43c6-aeef-ebb4d4f2df5f",
+      "dataCollectionId": "Live939au0gi89as22c955b",
+      "data": {
+        "url": "https://youtube.com/live/XjcJzL9_nQU?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "1b60464c-aa17-43c6-aeef-ebb4d4f2df5f",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_manualSort_60237302-57d5-40ae-9f8c-675ff11382c6": "41s",
+        "_createdDate": {
+          "$date": "2026-11-18T08:36:17.453Z"
+        },
+        "_updatedDate": {
+          "$date": "2026-11-18T08:38:46.424Z"
+        },
+        "url2": "https://www.youtube.com/shorts/PLGyfFDTgTU",
+        "title": "11월18일.수.재방송",
+        "newField1": "2",
+        "newField": "wix:document://v1/ugd/791f71_0810a21f86414939a5dc9ef944ec94b1.pdf/%EC%A3%BC%ED%99%A9%2011,12%20%EC%B6%94%EA%B0%80%EC%9E%90%EB%A3%8C_%EB%8B%B5%EC%A7%80.pdf"
+      }
+    },
+    {
+      "id": "a210013c-d742-4851-a637-90dddbeeb6c5",
+      "dataCollectionId": "Live939au0gi89as22c955b",
+      "data": {
+        "url": "https://youtube.com/live/I1OXR81ufZw?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "a210013c-d742-4851-a637-90dddbeeb6c5",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_manualSort_60237302-57d5-40ae-9f8c-675ff11382c6": "41u",
+        "_createdDate": {
+          "$date": "2026-11-09T08:36:08.663Z"
+        },
+        "_updatedDate": {
+          "$date": "2026-11-18T08:36:26.227Z"
+        },
+        "url2": "https://www.youtube.com/shorts/3d-Klz3hb4g",
+        "title": "11월16일.월.재방송",
+        "newField1": "3"
+      }
+    },
+    {
+      "id": "f7b72c9b-17b9-4337-8495-71cd1e33d7a5",
+      "dataCollectionId": "Live939au0gi89as22c955b",
+      "data": {
+        "url": "https://youtube.com/live/cQrA_NKvQ7M?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "_id": "f7b72c9b-17b9-4337-8495-71cd1e33d7a5",
+        "_owner": "cc154f4f-b726-4c9b-9c83-546313419d99",
+        "_manualSort_60237302-57d5-40ae-9f8c-675ff11382c6": "g",
+        "_createdDate": {
+          "$date": "2025-04-22T16:24:20.071Z"
+        },
+        "_updatedDate": {
+          "$date": "2026-11-02T08:59:58.669Z"
+        },
+        "url2": "https://www.youtube.com/shorts/BQMCWTUDZMo",
+        "title": "개강 Orientation 11월2일",
+        "newField1": "4"
+      }
+    }
+  ],
+  "직장초급반": [
+    {
+      "id": "97597dd1-37da-4c6d-9f46-642f3842a04f",
+      "dataCollectionId": "Live939au0gi89as22c9z6b",
+      "data": {
+        "url": "https://youtube.com/live/T1KBbY9Q7Fc?feature=share",
+        "image": "wix:image://v1/cc154f_6be36b0122404d6e875cfe80140a9df8~mv2.jpg/ChatGPT%20Image%202025%EB%85%84%204%EC%9B%94%2011%EC%9D%BC%20%EC%98%A4%ED%9B%84%2009_29_15_edited.jpg#originWidth=1000&originHeight=1024",
+        "document": "wix:document://v1/ugd/20fbd4_50382533316f467fbe4eb45e884c919b.pdf/Green_10_11_12_combined.pdf",
+        "_id": "97597dd1-37da-4c6d-9f46-642f3842a04f",
+        "_owner": "cc154f4f-b726-4c9b-9c83-546313419d99",
+        "_createdDate": {
+          "$date": "2025-04-22T16:03:58.540Z"
+        },
+        "_manualSort_d288c38e-41a7-4f5a-89fd-92fe09946a7c": "3",
+        "_manualSort_71e53a04-678d-4e5a-a401-0f1af077f5f8": "4",
+        "_updatedDate": {
+          "$date": "2026-11-16T12:19:06.150Z"
+        },
+        "url2": "https://www.youtube.com/shorts/3d-Klz3hb4g",
+        "url1": "https://youtube.com/live/W72PnM3urfI?feature=share",
+        "title": "오늘 Live 생방송",
+        "newField": "1"
+      }
+    },
+    {
+      "id": "e98491ea-c6c2-4c3b-a145-041b50a90af3",
+      "dataCollectionId": "Live939au0gi89as22c9z6b",
+      "data": {
+        "url": "https://youtube.com/live/T1KBbY9Q7Fc?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "document": "wix:document://v1/ugd/20fbd4_50382533316f467fbe4eb45e884c919b.pdf/Green_10_11_12_combined.pdf",
+        "_id": "e98491ea-c6c2-4c3b-a145-041b50a90af3",
+        "_owner": "791f7148-f921-4c75-a308-1a2d43ac8e26",
+        "_createdDate": {
+          "$date": "2026-10-12T09:32:51.681Z"
+        },
+        "_manualSort_71e53a04-678d-4e5a-a401-0f1af077f5f8": "5",
+        "_updatedDate": {
+          "$date": "2026-11-16T12:19:06.402Z"
+        },
+        "url2": "https://www.youtube.com/shorts/3d-Klz3hb4g",
+        "url1": "https://youtube.com/live/W72PnM3urfI?feature=share",
+        "title": "11월16일.월.재방송",
+        "newField": "3"
+      }
+    },
+    {
+      "id": "b3991d48-cb53-4891-869a-59923376e57c",
+      "dataCollectionId": "Live939au0gi89as22c9z6b",
+      "data": {
+        "url": "https://youtube.com/live/-L1Ln52jDvs?feature=share",
+        "image": "wix:image://v1/cc154f_920435b6cb55466bb6f3546eb4d906d8~mv2.png/Ben%EC%8C%A4_%ED%8E%B8%EC%A7%91%EB%B3%B8%20(1).png#originWidth=364&originHeight=364",
+        "document": "wix:document://v1/archives/70430b_073a9ca6813f4400a953f5088addd2ef.zip/Green17,18.zip",
+        "_id": "b3991d48-cb53-4891-869a-59923376e57c",
+        "_owner": "cc154f4f-b726-4c9b-9c83-546313419d99",
+        "_createdDate": {
+          "$date": "2025-04-22T16:04:26.306Z"
+        },
+        "_manualSort_71e53a04-678d-4e5a-a401-0f1af077f5f8": "q",
+        "_updatedDate": {
+          "$date": "2026-11-03T01:50:35.902Z"
+        },
+        "url2": "https://www.youtube.com/shorts/BQMCWTUDZMo",
+        "url1": "https://www.youtube.com/live/CWuw8_8xb-M?si=ADll64an3Sml1Elb",
+        "title": "개강 Orientation 11월2일",
+        "newField": "4"
+      }
+    }
+  ],
+  "기타": []
+}
